@@ -1,6 +1,19 @@
-# FrameCraft
+<div align="center">
 
-**100 code-rendered film styles for Antigravity. Pick a style, bring your story, and your agent directs, draws, scores, and mixes the film entirely in code.**
+# 🎬 Antigravity FrameCraft
+
+**100 code-rendered film styles for Antigravity.**  
+Pick a style, bring your story, and your agent directs, storyboards, animates, scores, and mixes the film entirely in code.
+
+[![Built for Antigravity](https://img.shields.io/badge/Built%20for-Antigravity-4F46E5?style=for-the-badge)](https://github.com/rinturaj/antigravity-framecraft)
+[![Styles](https://img.shields.io/badge/Styles-100-0EA5E9?style=for-the-badge)](styles/README.md)
+[![Node](https://img.shields.io/badge/Node-%3E%3D20-339933?style=for-the-badge&logo=node.js&logoColor=white)](package.json)
+[![Python](https://img.shields.io/badge/Python-%3E%3D3.11-3776AB?style=for-the-badge&logo=python&logoColor=white)](requirements.txt)
+[![GitHub Stars](https://img.shields.io/github/stars/rinturaj/antigravity-framecraft?style=for-the-badge)](https://github.com/rinturaj/antigravity-framecraft/stargazers)
+
+[**Demo**](#demo) · [**How It Works**](#how-it-works) · [**Included Skills**](#included-skills) · [**Install**](#install--use-in-antigravity) · [**Style Index**](styles/README.md)
+
+</div>
 
 ## How It Works
 
