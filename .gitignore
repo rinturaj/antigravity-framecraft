@@ -4,6 +4,7 @@ node_modules/
 .release/
 films/
 *.mp4
+!docs/demo/*.mp4
 core/tts/*.onnx
 core/tts/*.bin
 core/audio/instruments/

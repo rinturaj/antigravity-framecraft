@@ -13,6 +13,18 @@
 
 Every film is rendered frame by frame via headless Chromium (Canvas 2D / WebGL / Three.js), scored with procedural/sampled audio, narrated via offline or online TTS, and mastered with `ffmpeg` loudnorm.
 
+## Demo
+
+**Animated Story Short (9:16, 1080×1920, Gemini Voice + 3-layer parallax)** — *"He opened the brass box at midnight. Inside... it wasn't gold. It moved."*
+
+<div align="center">
+  <a href="docs/demo/brass-box-midnight-ref.mp4">
+    <img src="docs/demo/brass-box-midnight-preview.gif" width="320" alt="FrameCraft Animated Story Short Demo — The Brass Box at Midnight">
+  </a>
+  <br>
+  <a href="https://github.com/rinturaj/antigravity-framecraft/raw/master/docs/demo/brass-box-midnight-ref.mp4">▶ Watch / Download full 1080×1920 MP4 (with Gemini Voice & SFX)</a>
+</div>
+
 ## Included Skills
 
 - **`framecraft`** (`skills/framecraft/SKILL.md`): Direct, draw, score, and mix code-rendered films across 100 visual styles.
