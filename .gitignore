@@ -1,0 +1,14 @@
+node_modules/
+.venv/
+.fc-deps.lock/
+.release/
+films/
+*.mp4
+core/tts/*.onnx
+core/tts/*.bin
+core/audio/instruments/
+core/assets/polyhaven/*.hdr
+core/assets/polyhaven/*.exr
+.DS_Store
+__pycache__/
+*.pyc

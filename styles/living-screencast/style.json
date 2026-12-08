@@ -1,0 +1,23 @@
+{
+ "slug": "living-screencast",
+ "num": "68",
+ "en": "Mascot Screencast",
+ "cn": "像素小人录屏",
+ "aka": [
+  "Living Screencast",
+  "活体实机录屏"
+ ],
+ "category_en": "Screens & Interfaces",
+ "category_cn": "屏幕界面",
+ "film": "Clawd Moves In",
+ "film_cn": "Clawd 搬进来了",
+ "line": "A pixel mascot hops out of the terminal into the agent IDE and acts out planning and self-checks in one take.",
+ "line_cn": "像素小人搬进智能体应用，一镜到底演示规划与自检。",
+ "uses": [
+  "Product tutorials",
+  "Feature launches",
+  "Onboarding"
+ ],
+ "frame_sec": 5.94,
+ "dur": 59.4
+}

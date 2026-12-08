@@ -1,0 +1,19 @@
+{
+ "slug": "animated-story-short",
+ "num": "100",
+ "en": "Animated Story Short",
+ "cn": "竖屏故事动画短片",
+ "category_en": "Cartoons",
+ "category_cn": "卡通动画",
+ "size": "1080x1920",
+ "film": "The Shovel Baron",
+ "film_cn": "铁锹大王",
+ "line": "A vertical 9:16 animated true-story short with hand-inked cels, hold-burst-hold camera punctuation, 160 wpm narration, and word-by-word captions.",
+ "line_cn": "9:16 竖屏手绘赛璐璐故事短片，快切构图、停顿-爆发-停顿镜头语法、160 词/分旁白与逐词字幕。",
+ "uses": [
+  "Vertical Shorts & Reels",
+  "True-story explainers",
+  "Strange-fact storytelling"
+ ],
+ "dur": 85.0
+}

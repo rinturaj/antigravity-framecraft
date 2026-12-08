@@ -1,0 +1,12 @@
+{
+  "name": "framecraft",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Code-rendered film styles for Antigravity: each style ships a prompt and production toolkit.",
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "playwright-core": "^1.63.0",
+    "three": "^0.170.0"
+  }
+}
