@@ -5,6 +5,7 @@
   "type": "module",
   "description": "Code-rendered film styles for Antigravity: each style ships a prompt and production toolkit.",
   "engines": { "node": ">=20" },
+  "license": "SEE LICENSE IN LICENSE",
   "dependencies": {
     "playwright-core": "^1.63.0",
     "three": "^0.170.0"

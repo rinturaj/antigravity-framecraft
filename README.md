@@ -9,9 +9,10 @@ Pick a style, bring your story, and your agent directs, storyboards, animates, s
 [![Styles](https://img.shields.io/badge/Styles-100-0EA5E9?style=for-the-badge)](styles/README.md)
 [![Node](https://img.shields.io/badge/Node-%3E%3D20-339933?style=for-the-badge&logo=node.js&logoColor=white)](package.json)
 [![Python](https://img.shields.io/badge/Python-%3E%3D3.11-3776AB?style=for-the-badge&logo=python&logoColor=white)](requirements.txt)
+[![License](https://img.shields.io/badge/License-MIT%20%2F%20CC%20BY--NC%204.0-F59E0B?style=for-the-badge)](LICENSE)
 [![GitHub Stars](https://img.shields.io/github/stars/rinturaj/antigravity-framecraft?style=for-the-badge)](https://github.com/rinturaj/antigravity-framecraft/stargazers)
 
-[**Demo**](#demo) · [**How It Works**](#how-it-works) · [**Included Skills**](#included-skills) · [**Install**](#install--use-in-antigravity) · [**Style Index**](styles/README.md)
+[**Demo**](#demo) · [**How It Works**](#how-it-works) · [**Included Skills**](#included-skills) · [**Install**](#install--use-in-antigravity) · [**Style Index**](styles/README.md) · [**Credits & License**](#credits--license)
 
 </div>
 
@@ -89,3 +90,17 @@ Or customize/create a style (saved to `~/framecraft-styles/`):
 - **Python 3.11+** (or `uv`)
 
 Run `sh tools/setup.sh` to check system tools and `sh tools/setup.sh deps` to install Node and Python dependencies into this library folder.
+
+## Credits & License
+
+This repository includes and adapts material from [**Lemo-Opuscar by Lemomo (LemoLab)**](https://github.com/lemomo-ai/lemo-opuscar): `DIRECTOR.md`, `TECHNIQUE.md`, `MY-STYLES.md`, `AGENTS.md`, `styles/*/STYLE.md` and `styles/*/DEMO.md`, and the toolkit and assets in `core/` and `tools/`.
+
+- **Docs ([CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/))**: All Markdown documentation (`AGENTS.md`, `DIRECTOR.md`, `TECHNIQUE.md`, `MY-STYLES.md`, `core/README.md`, `styles/README.md`, and each style's `STYLE.md` and `DEMO.md`) is licensed under the **Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)** licence ([LICENSES/CC-BY-NC-4.0.txt](LICENSES/CC-BY-NC-4.0.txt)).
+  - **Commercial restriction**: The docs **cannot be used commercially** (for example, in a paid product or a service run for commercial advantage) without a commercial licence from Lemomo (LemoLab) — see [LICENSE](LICENSE) for full terms.
+  - **Changes made to the docs**: Adapted `AGENTS.md`, `DIRECTOR.md`, `TECHNIQUE.md`, `MY-STYLES.md`, `core/README.md`, and style `STYLE.md`/`DEMO.md` guides for **Antigravity** (interactive `ask_question` prompts for style, aspect ratio, and voice selection; Antigravity's `image-generator` subagent for `✦` styles; Gemini Voice `gemini-3.8-flash-tts` default narration; `~/framecraft-styles/` custom style directory; `tools/setup.sh` integration; mandatory visual storyboard approval gate; active camera choreography and cutout/code animation rules; plus the `animated-story-short` style and `script-expander` skill).
+- **Contributed Styles**:
+  - **Memphis Diorama by EianLu, in Lemo-Opuscar by Lemomo (LemoLab)** (`styles/memphis-diorama/`)
+  - **Crayon World 3D by 2nd1st, in Lemo-Opuscar by Lemomo (LemoLab)** (`styles/crayon-world/`)
+- **Code ([MIT License](LICENSES/MIT.txt))**: Code in `core/`, `tools/`, and `skills/` adapted from Lemo-Opuscar is licensed under the **MIT License** (`Copyright (c) 2026 SecondFirst Pty Ltd, trading as LemoLab`; see [LICENSE](LICENSE) and [LICENSES/MIT.txt](LICENSES/MIT.txt)).
+- **Vertical Animated Short Grammar**: The `animated-story-short` style (`styles/animated-story-short/`) incorporates pacing and shot-grammar concepts adapted from [beomap-lab](https://github.com/hieudvu/beomap-lab) under the **MIT License** (`Copyright (c) 2026 beomap lab`).
+- **Third-Party Material**: Poly Haven models/textures, audio sample libraries, OFL fonts, Kokoro TTS models, and other third-party assets retain their own licences and attribution terms as listed in [LICENSE](LICENSE), [LICENSES/](LICENSES/), [core/assets/polyhaven/SOURCES.md](core/assets/polyhaven/SOURCES.md), [core/audio/INSTRUMENTS.md](core/audio/INSTRUMENTS.md), [core/fonts/OFL.md](core/fonts/OFL.md), [core/tts/KOKORO-SOURCES.md](core/tts/KOKORO-SOURCES.md), and each style's `CREDITS` file.

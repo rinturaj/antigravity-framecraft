@@ -4,7 +4,7 @@ One example among many. Don't reuse its story, arc, shots, props or timings.
 
 Demo: *The Butterfly* (《蝴蝶》, 64.5 s) · `crayon-world.mp4` · source in [`demo/`](demo/)
 
-Style and demo by [2nd1st](https://github.com/2nd1st), contributed to FrameCraft in [pull request #17](https://github.com//framecraft/pull/17).
+Style and demo by [2nd1st](https://github.com/2nd1st), contributed to [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) in [pull request #17](https://github.com/lemomo-ai/lemo-opuscar/pull/17).
 
 ## Story & structure
 
